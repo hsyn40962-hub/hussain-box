@@ -534,6 +534,10 @@ pullCloud(true);
 setInterval(()=>{if(document.visibilityState==='visible')pullCloud(false)},5000);
 window.addEventListener('online',()=>pullCloud(true));
 window.addEventListener('offline',()=>setSyncUI('offline','انقطع النت — محفوظ محلياً'));
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('./sw.js').catch(() => {});
+}
+  
 </script>
 </body>
 </html>
