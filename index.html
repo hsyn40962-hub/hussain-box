@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1">
-<meta name="theme-color" content="#3b0712">
+<meta name="theme-color" content="#7f1d1d">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="صندوق الإمام الحسين">
+<meta name="apple-mobile-web-app-title" content="صندوق الحسين">
+<link rel="manifest" href="manifest.json">
 <link rel="icon" type="image/png" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <title>صندوق الإمام الحسين عليه السلام</title>
@@ -55,7 +56,6 @@ button:active{transform:scale(.96)}
 
 .app{max-width:740px;margin:auto;padding:16px 14px 96px}
 
-/* Hero Header */
 .top{
   background:linear-gradient(135deg,#2b040c 0%,#6b0f1a 52%,#991b1b 100%);
   color:#fff;
@@ -115,7 +115,6 @@ button:active{transform:scale(.96)}
   background:#fbbf24;animation:pulseDot 1.8s infinite
 }
 
-/* Tabs */
 .tabs{display:flex;gap:8px;overflow:auto;padding:16px 2px 6px;scrollbar-width:none}
 .tabs::-webkit-scrollbar{display:none}
 .tabs button{
@@ -130,7 +129,6 @@ button:active{transform:scale(.96)}
   transform:translateY(-1px)
 }
 
-/* Cards & Goal */
 .card{
   background:var(--card);border:1px solid var(--line);
   border-radius:20px;padding:16px;box-shadow:var(--shadow);margin-top:12px
@@ -163,7 +161,6 @@ button:active{transform:scale(.96)}
 }
 .smallbtn{border:0;background:#ffe4e6;border-radius:10px;padding:7px 11px;color:#991b1b;font-weight:700}
 
-/* List */
 .list{display:flex;flex-direction:column;gap:9px}
 .tx{
   display:flex;align-items:center;gap:11px;background:#fff;
@@ -180,7 +177,6 @@ button:active{transform:scale(.96)}
 .txmain small{color:var(--muted);font-size:11.5px;display:block;line-height:1.45}
 .amount{font-weight:900;white-space:nowrap;font-size:14px;color:#991b1b}
 
-/* Forms & Panels */
 .panel{display:none}
 .panel.active{display:block;animation:panelEnter .32s cubic-bezier(.22,1,.36,1) both}
 .form{background:#fff;padding:18px;border-radius:20px;border:1px solid var(--line);box-shadow:var(--shadow)}
